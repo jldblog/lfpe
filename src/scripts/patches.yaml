@@ -166,3 +166,9 @@ videos:
   # 506
   - id: 69lmLakvDdE
     title: "Daniel Kokotajlo: Threat of Superintelligent AI | Lex Fridman Podcast #506"
+   # 507
+  - id: Ghu6Od2nCuA
+    title: "Boris Cherny & Katelyn Lesse: Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507"
+    guests:
+      - Boris Cherny
+      - Katelyn Lesse
